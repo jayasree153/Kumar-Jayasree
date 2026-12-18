@@ -1,0 +1,132 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeQuest | Coding Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>⚡ CodeQuest</h2>
+        <p class="menu-title">MENU</p>
+        <a class="active" href="#dashboard">Dashboard</a>
+        <a href="#problems">My Problems</a>
+        <p class="sidebar-note">Keep learning. Keep growing.</p>
+    </aside>
+
+    <main class="main-content">
+        <header>
+            <div>
+                <h1>Dashboard</h1>
+                <p>Track your coding journey.</p>
+            </div>
+            <div class="date" id="today"></div>
+        </header>
+
+        <section class="stats" id="dashboard">
+            <div class="stat-card">
+                <span>Total Problems</span>
+                <h2 id="total">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Solved</span>
+                <h2 id="solved">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Pending</span>
+                <h2 id="pending">0</h2>
+            </div>
+            <div class="stat-card">
+                <span>Completion</span>
+                <h2 id="percentage">0%</h2>
+            </div>
+        </section>
+
+        <section class="panel">
+            <h2>Add New Problem</h2>
+
+            <form id="problemForm">
+                <input type="text" id="problemName"
+                    placeholder="Problem name" required>
+
+                <input type="text" id="platform"
+                    placeholder="Platform (LeetCode, HackerRank...)"
+                    required>
+
+                <select id="language" required>
+                    <option value="">Select language</option>
+                    <option>Java</option>
+                    <option>Python</option>
+                    <option>JavaScript</option>
+                    <option>C++</option>
+                </select>
+
+                <select id="difficulty" required>
+                    <option value="">Difficulty</option>
+                    <option>Easy</option>
+                    <option>Medium</option>
+                    <option>Hard</option>
+                </select>
+
+                <select id="status" required>
+                    <option value="Pending">Pending</option>
+                    <option value="Solved">Solved</option>
+                </select>
+
+                <button type="submit">+ Add Problem</button>
+            </form>
+        </section>
+
+        <section class="panel" id="problems">
+            <div class="section-heading">
+                <div>
+                    <h2>My Coding Problems</h2>
+                    <p>Manage your practice list.</p>
+                </div>
+            </div>
+
+            <div class="filters">
+                <input type="search" id="search"
+                    placeholder="Search problems...">
+
+                <select id="difficultyFilter">
+                    <option value="All">All Difficulties</option>
+                    <option>Easy</option>
+                    <option>Medium</option>
+                    <option>Hard</option>
+                </select>
+
+                <select id="statusFilter">
+                    <option value="All">All Status</option>
+                    <option>Solved</option>
+                    <option>Pending</option>
+                </select>
+            </div>
+
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Problem</th>
+                            <th>Platform</th>
+                            <th>Language</th>
+                            <th>Difficulty</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody id="problemList"></tbody>
+                </table>
+            </div>
+            <p id="emptyMessage">No problems added yet. Start practicing!</p>
+        </section>
+
+        <footer>© 2026 CodeQuest | Keep Coding 🚀</footer>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
