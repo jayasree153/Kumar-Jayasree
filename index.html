@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NewsHub - Latest News</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">News<span>Hub</span></div>
+
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#news">Latest News</a>
+            <a href="#bookmarks">Bookmarks</a>
+        </nav>
+
+        <button id="themeBtn">🌙</button>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+
+            <h1>Stay Updated.<br>Stay Informed.</h1>
+
+            <p>
+                Discover the latest news from around
+                the world in one simple platform.
+            </p>
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search news..."
+                >
+
+                <button onclick="searchNews()">Search</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="categories">
+
+        <h2>Explore Categories</h2>
+
+        <div class="category-buttons">
+
+            <button onclick="loadNews('general')">General</button>
+            <button onclick="loadNews('technology')">Technology</button>
+            <button onclick="loadNews('business')">Business</button>
+            <button onclick="loadNews('sports')">Sports</button>
+            <button onclick="loadNews('health')">Health</button>
+            <button onclick="loadNews('science')">Science</button>
+
+        </div>
+
+    </section>
+
+    <section class="news-section" id="news">
+
+        <h2>Latest News</h2>
+
+        <p>Explore what's happening around the world.</p>
+
+        <div id="newsContainer" class="news-container">
+            Loading news...
+        </div>
+
+    </section>
+
+    <section class="bookmarks-section" id="bookmarks">
+
+        <h2>My Bookmarks ⭐</h2>
+
+        <div id="bookmarkContainer" class="news-container">
+            No bookmarks yet.
+        </div>
+
+    </section>
+
+    <footer>
+        <h2>NewsHub</h2>
+        <p>Stay informed. Stay ahead.</p>
+        <p>© 2026 NewsHub. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
